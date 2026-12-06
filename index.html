@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FlowMetric | Automação operacional e dashboards em tempo real</title>
+<meta name="description" content="Troque planilhas soltas por uma operação automatizada. A FlowMetric reduz horas manuais e mostra sua logística e serviços em tempo real. Setup em 48h.">
+<meta name="theme-color" content="#0c1b33">
+<link rel="canonical" href="https://flowmetric.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FlowMetric | Automação operacional em tempo real">
+<meta property="og:description" content="Menos planilha, mais margem. Setup em 48h.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c1b33'/%3E%3Cpath d='M7 21c5 0 4-10 9-10s4 10 9 10' fill='none' stroke='%23ff6a13' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FlowMetric","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"490","priceCurrency":"BRL"}}</script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 14l4-4 4 4 5-6"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+</svg>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="FlowMetric, início">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0c1b33"/><path d="M7 21c5 0 4-10 9-10s4 10 9 10" fill="none" stroke="#ff6a13" stroke-width="3" stroke-linecap="round"/></svg>
+      FlowMetric
+    </a>
+    <nav aria-label="Principal" class="links">
+      <a href="#solucao">Solução</a><a href="#roi">Calculadora</a><a href="#recursos">Recursos</a><a href="#planos">Planos</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-sm" href="#demo">Agendar demo</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <h1>Recupere até 70% das horas que sua equipe perde em planilhas</h1>
+      <p class="lead">A FlowMetric automatiza tarefas operacionais e mostra frota, serviços e entregas em um dashboard em tempo real. Menos retrabalho, decisões no mesmo dia.</p>
+      <div class="cta-row">
+        <a class="btn" href="#roi">Calcular meu retorno</a>
+        <a class="btn btn-ghost" href="#demo">Falar com especialista</a>
+      </div>
+      <ul class="proof" aria-label="Prova social">
+        <li><strong>+320</strong> empresas atendidas</li>
+        <li><strong>48h</strong> de setup</li>
+        <li><strong>4,9/5</strong> nota média dos clientes</li>
+      </ul>
+    </div>
+    <div class="mock" role="img" aria-label="Prévia do dashboard FlowMetric com indicadores, gráfico de entregas e lista de ordens">
+      <div class="mock-bar"><i></i><i></i><i></i><span>Operação hoje</span><b class="live">ao vivo</b></div>
+      <div class="kpis">
+        <div><small>Entregas no prazo</small><strong id="kpi1">94,2%</strong></div>
+        <div><small>Ordens abertas</small><strong id="kpi2">128</strong></div>
+        <div><small>Custo por rota</small><strong>R$ 38,40</strong></div>
+      </div>
+      <div class="bars"><i style="--h:42%"></i><i style="--h:58%"></i><i style="--h:50%"></i><i style="--h:72%"></i><i style="--h:64%"></i><i style="--h:86%"></i><i style="--h:78%"></i><i style="--h:94%"></i></div>
+      <ul class="rows">
+        <li><span>#4821 Rota BH-Contagem</span><em class="ok">Concluída</em></li>
+        <li><span>#4822 Visita técnica Savassi</span><em class="run">Em rota</em></li>
+        <li><span>#4823 Coleta Betim</span><em class="late">Atrasada</em></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="solucao">
+  <div class="wrap">
+    <h2>Da planilha solta à operação que se organiza sozinha</h2>
+    <div class="vs">
+      <article class="vs-card before">
+        <h3>Operação manual</h3>
+        <ul>
+          <li>Dados copiados entre 6 planilhas diferentes</li>
+          <li>Fechamento do mês leva dias e vem com erros</li>
+          <li>Atraso descoberto só quando o cliente reclama</li>
+          <li>Cada gestor com uma versão da verdade</li>
+        </ul>
+      </article>
+      <article class="vs-card after">
+        <h3>Com a FlowMetric</h3>
+        <ul>
+          <li>Uma fonte única, integrada ao seu ERP e WhatsApp</li>
+          <li>Relatórios prontos e conferidos automaticamente</li>
+          <li>Alertas antes do atraso acontecer</li>
+          <li>Dashboard em tempo real para toda a diretoria</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="roi">
+  <div class="wrap roi">
+    <div>
+      <h2>Quanto sua operação devolve em um ano?</h2>
+      <p class="lead">Ajuste os controles com a sua realidade. Consideramos automação de 70% das tarefas manuais e o plano Profissional (R$ 1.490/mês + setup de R$ 4.900).</p>
+      <form class="sliders" onsubmit="return false" aria-label="Calculadora de ROI">
+        <label>Colaboradores na operação <output id="o-c">8</output>
+          <input type="range" id="r-c" min="1" max="100" value="8"></label>
+        <label>Horas manuais por pessoa, por semana <output id="o-h">12 h</output>
+          <input type="range" id="r-h" min="1" max="40" value="12"></label>
+        <label>Custo médio por hora da equipe <output id="o-v">R$ 45</output>
+          <input type="range" id="r-v" min="15" max="200" step="5" value="45"></label>
+      </form>
+    </div>
+    <div class="res" aria-live="polite">
+      <div><small>Horas economizadas por mês</small><strong id="res-h">0 h</strong></div>
+      <div><small>Economia anual líquida</small><strong id="res-e" class="big">R$ 0</strong></div>
+      <div><small>Payback estimado</small><strong id="res-p">-</strong></div>
+      <a class="btn" href="#demo">Quero esse resultado</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="recursos">
+  <div class="wrap">
+    <h2>Tudo que a operação precisa, sem trocar de sistema</h2>
+    <div class="grid3">
+      <article><svg class="ic"><use href="#i-bolt"/></svg><h3>Automação de rotinas</h3><p>Ordens, cobranças e relatórios disparam sozinhos a partir de regras que você define.</p></article>
+      <article><svg class="ic"><use href="#i-chart"/></svg><h3>Dashboards em tempo real</h3><p>Prazo, custo e produtividade por rota, equipe ou cliente, atualizados a cada minuto.</p></article>
+      <article><svg class="ic"><use href="#i-bell"/></svg><h3>Alertas preventivos</h3><p>Avisamos no WhatsApp ou e-mail quando uma entrega corre risco de atrasar.</p></article>
+      <article><svg class="ic"><use href="#i-link"/></svg><h3>Integração com seu ERP</h3><p>Conecte planilhas, ERP e API em horas, sem projeto de TI longo.</p></article>
+      <article><svg class="ic"><use href="#i-users"/></svg><h3>Permissões por equipe</h3><p>Cada gestor vê só o que precisa, com histórico de quem alterou o quê.</p></article>
+      <article><svg class="ic"><use href="#i-shield"/></svg><h3>Segurança e LGPD</h3><p>Dados criptografados, backups diários e trilha de auditoria completa.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec tint" id="planos">
+  <div class="wrap">
+    <h2>Planos que crescem com a operação</h2>
+    <div class="toggle" role="group" aria-label="Periodicidade">
+      <button type="button" class="on" data-per="m" aria-pressed="true">Mensal</button>
+      <button type="button" data-per="a" aria-pressed="false">Anual <b>20% OFF</b></button>
+    </div>
+    <div class="grid3 plans">
+      <article><h3>Essencial</h3><p class="price">R$ <span data-p="490">490</span><small>/mês</small></p><ul><li>Até 5 usuários</li><li>3 dashboards</li><li>Suporte por e-mail</li></ul><a class="btn btn-ghost" href="#demo">Começar</a></article>
+      <article class="pop"><h3>Profissional</h3><p class="price">R$ <span data-p="1490">1.490</span><small>/mês</small></p><ul><li>Até 25 usuários</li><li>Dashboards ilimitados</li><li>Alertas no WhatsApp</li><li>Integração com ERP</li></ul><a class="btn" href="#demo">Escolher este plano</a></article>
+      <article><h3>Enterprise</h3><p class="price">R$ <span data-p="3990">3.990</span><small>/mês</small></p><ul><li>Usuários ilimitados</li><li>SSO e auditoria</li><li>Gerente de sucesso dedicado</li></ul><a class="btn btn-ghost" href="#demo">Falar com vendas</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="demo">
+  <div class="wrap form-wrap">
+    <div>
+      <h2>Veja a FlowMetric com os dados da sua operação</h2>
+      <p class="lead">Em 30 minutos, mostramos como ficaria o seu dashboard. Resposta em até 1 dia útil.</p>
+    </div>
+    <form id="lead" novalidate>
+      <div class="f"><label for="nome">Nome completo</label><input id="nome" name="nome" autocomplete="name" required><span class="err" role="alert"></span></div>
+      <div class="f"><label for="email">E-mail corporativo</label><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@suaempresa.com.br" required><span class="err" role="alert"></span></div>
+      <div class="f"><label for="whats">WhatsApp</label><input id="whats" name="whatsapp" type="tel" inputmode="numeric" autocomplete="tel" placeholder="(31) 99999-9999" required><span class="err" role="alert"></span></div>
+      <div class="f"><label for="porte">Tamanho da empresa</label>
+        <select id="porte" name="porte" required><option value="">Selecione</option><option>1 a 10 colaboradores</option><option>11 a 50 colaboradores</option><option>51 a 200 colaboradores</option><option>Mais de 200 colaboradores</option></select><span class="err" role="alert"></span></div>
+      <button class="btn" id="send" type="submit">Agendar minha demo</button>
+      <p class="note">Sem spam. Seus dados seguem a LGPD.</p>
+    </form>
+  </div>
+</section>
+
+<section class="sec tint" id="faq">
+  <div class="wrap narrow">
+    <h2>Perguntas frequentes</h2>
+    <div class="faq">
+      <details><summary>Quanto tempo leva para colocar no ar?</summary><p>Em média 48 horas para conectar suas fontes de dados e publicar os primeiros dashboards.</p></details>
+      <details><summary>Preciso trocar meu ERP ou minhas planilhas?</summary><p>Não. A FlowMetric lê os dados onde eles já estão e devolve o resultado automatizado.</p></details>
+      <details><summary>Existe fidelidade ou multa de cancelamento?</summary><p>Os planos mensais não têm fidelidade. No anual, você paga 20% menos por 12 meses.</p></details>
+      <details><summary>Meus dados ficam seguros?</summary><p>Sim. Criptografia em trânsito e em repouso, backups diários e conformidade com a LGPD.</p></details>
+      <details><summary>Como o payback é calculado?</summary><p>Dividimos o investimento inicial pela economia mensal líquida, já descontada a mensalidade.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div><a class="logo" href="#top">FlowMetric</a><p>Automação operacional para empresas de serviços e logística.</p></div>
+    <nav aria-label="Rodapé"><a href="#solucao">Solução</a><a href="#recursos">Recursos</a><a href="#planos">Planos</a><a href="#faq">FAQ</a></nav>
+    <p class="small">Projeto fictício de portfólio. © 2026 FlowMetric. Belo Horizonte, MG.</p>
+  </div>
+</footer>
+
+<dialog id="modal" aria-labelledby="m-t">
+  <h3 id="m-t">Lead enviado com sucesso</h3>
+  <p>Payload enviado ao webhook (simulação):</p>
+  <pre id="payload"></pre>
+  <button class="btn btn-sm" id="m-x" type="button">Fechar</button>
+</dialog>
+</body>
+</html>
